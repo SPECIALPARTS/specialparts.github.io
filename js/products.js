@@ -17,6 +17,9 @@ document.addEventListener("DOMContentLoaded", () => {
       .replace(/\s+/g, "");
 
   cards.forEach((c) => (c._s = norm(c.dataset.s || "")));
+  // «اعرض المتوفر بس»: يخفي الأصناف اللي لسه هتوصل
+  const onlyIn = document.getElementById("pOnlyIn");
+  if (onlyIn) onlyIn.addEventListener("change", run);
 
   let timer;
   input.addEventListener("input", () => {
@@ -28,14 +31,15 @@ document.addEventListener("DOMContentLoaded", () => {
     const q = norm(input.value);
     let shown = 0;
     cards.forEach((c) => {
-      const ok = !q || c._s.includes(q);
+      const ok = (!q || c._s.includes(q)) && (!onlyIn || !onlyIn.checked || c.classList.contains("is-in"));
       c.hidden = !ok;
       if (ok) shown++;
     });
     groups.forEach((g) => (g.hidden = !g.querySelector(".p-card:not([hidden])")));
     brands.forEach((b) => (b.hidden = !b.querySelector(".p-card:not([hidden])")));
 
-    if (!q) info.textContent = "";
+    if (!q && onlyIn && onlyIn.checked) info.textContent = `${shown} صنف متوفر في المخزن`;
+    else if (!q) info.textContent = "";
     else if (shown) info.textContent = `لقينا ${shown} صنف`;
     else info.innerHTML = 'مش لاقيين الصنف ده هنا، <a href="https://wa.me/201130151717" target="_blank" rel="noopener">ابعتلنا رقمه على واتساب</a> ونشوفهولك.';
   }
