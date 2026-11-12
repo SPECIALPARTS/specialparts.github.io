@@ -264,3 +264,16 @@ body.pm-products { background: var(--pm-cloud); color: var(--pm-graphite); }
   .pm-reveal { opacity: 1; transform: none; transition: none; }
   .pm-brand-card, .pm-product, .pm-btn, .pm-products .p-card, .pm-brand-card img, .pm-product img { transition: none; }
 }
+
+/* ===== التوفر في المخزن (12/11/2026): شريط «متوفر» / «يصل قريبًا» تحت صورة كل صنف ===== */
+.p-card { position: relative; }
+.p-stock { display: flex; align-items: center; justify-content: center; gap: 8px; flex-wrap: wrap; padding: 6px 10px; font-weight: 700; font-size: .88rem; letter-spacing: .2px; }
+.p-stock span::before { content: ""; display: inline-block; width: 8px; height: 8px; border-radius: 50%; margin-inline-end: 7px; vertical-align: middle; background: currentColor; }
+.p-stock small { font-weight: 600; font-size: .78rem; opacity: .85; }
+.p-stock.in { background: #E7F7EE; color: #12804A; border-top: 1px solid #C8EBD7; border-bottom: 1px solid #C8EBD7; }
+.p-stock.soon { background: #FFF6E0; color: #9A6200; border-top: 1px solid #F6E2AE; border-bottom: 1px solid #F6E2AE; }
+.p-card.is-soon img, .p-card.is-soon .p-noimg { opacity: .78; }
+.p-only-in { display: inline-flex; align-items: center; gap: 8px; margin-top: 12px; color: #F5F6F8; font-weight: 600; cursor: pointer; user-select: none; }
+.p-only-in input { width: 18px; height: 18px; accent-color: #1FAF54; }
+.p-brand-ceka .p-brand-head { border-right-color: #E8A317; }
+.p-brand-ceka .p-brand-logo { background: #E8A317; color: #111; }
