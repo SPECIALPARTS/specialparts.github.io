@@ -1,4 +1,19 @@
+# سبيشيال بارتس للتوريدات العمومية – Special Parts
+# مسموح لكل محركات البحث ومحركات الذكاء الاصطناعي بقراءة الموقع
+
 User-agent: *
+Allow: /
+
+# محركات بحث وإجابات الذكاء الاصطناعي (مسموح صراحةً)
+User-agent: OAI-SearchBot
+User-agent: ChatGPT-User
+User-agent: GPTBot
+User-agent: ClaudeBot
+User-agent: Claude-SearchBot
+User-agent: Claude-User
+User-agent: PerplexityBot
+User-agent: Google-Extended
+User-agent: Applebot-Extended
 Allow: /
 
 Sitemap: https://specialparts.github.io/sitemap.xml
