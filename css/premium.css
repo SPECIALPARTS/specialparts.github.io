@@ -277,3 +277,27 @@ body.pm-products { background: var(--pm-cloud); color: var(--pm-graphite); }
 .p-only-in input { width: 18px; height: 18px; accent-color: #1FAF54; }
 .p-brand-ceka .p-brand-head { border-right-color: #E8A317; }
 .p-brand-ceka .p-brand-logo { background: #E8A317; color: #111; }
+
+
+/* ===== صفحات الماركات والأسئلة الشائعة (ديسمبر 2026) ===== */
+.bp-crumbs { font-size: .9rem; color: var(--pm-mist); margin-bottom: 14px; }
+.bp-crumbs a { color: var(--pm-electric); }
+.pm-products .p-hero h1 span { color: var(--pm-electric); }
+.bp-facts { list-style: none; display: flex; flex-wrap: wrap; justify-content: center; gap: 8px 10px; max-width: 920px; margin: 0 auto 24px; padding: 0; }
+.bp-facts li { background: var(--pm-charcoal); border: 1px solid var(--pm-line); border-radius: 999px; padding: 8px 16px; font-size: .92rem; color: #F5F6F8; }
+.bp-facts b { color: var(--pm-amber); font-weight: 600; }
+.bp-facts a { color: #F5F6F8; }
+.bp-more { color: var(--pm-blue); font-weight: 600; white-space: nowrap; }
+.bp-related { background: #fff; }
+.bp-related h2 { color: var(--pm-graphite); margin-bottom: 18px; }
+.bp-links { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 16px; }
+.bp-link { display: block; background: var(--pm-cloud); border: 1px solid #DDE1E8; border-radius: 20px; padding: 20px; color: var(--pm-graphite); transition: transform .25s var(--pm-ease), border-color .25s; }
+.bp-link:hover { transform: translateY(-3px); border-color: var(--pm-blue); }
+.bp-link b { display: block; font-size: 1.1rem; margin-bottom: 4px; }
+.bp-link span { color: var(--pm-steel); font-size: .95rem; }
+.bp-faq .container { max-width: 860px; }
+.bp-qa { background: #fff; border: 1px solid #DDE1E8; border-radius: 20px; padding: 22px 24px; margin-bottom: 14px; }
+.bp-qa h2 { font-size: 1.2rem; color: var(--pm-graphite); margin-bottom: 8px; }
+.bp-qa p { color: var(--pm-steel); margin: 0; }
+.bp-qa .bp-qa-more { margin-top: 10px; font-weight: 600; }
+.bp-qa a { color: var(--pm-blue); }
